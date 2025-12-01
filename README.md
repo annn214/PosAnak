@@ -1,15 +1,49 @@
-<<<<<<< HEAD
 # PosAnak
 
-## Sistem informasi pemantauan tumbuh kembang anak Posyandu
+PosAnak adalah aplikasi sistem informasi berbasis web yang digunakan untuk membantu Posyandu dalam melakukan pendataan, pemantauan, serta pelaporan tumbuh kembang anak secara digital.
 
-# Feature
+## ✨ Fitur Aplikasi
 
-1. Tambah hapus edit data kegiatan
-2. Tambah hapus edit data berita
-3. Tambah hapus edit data anak
-4. Grafik perkembangan anak
-5. Notifikasi email kegiatan
-=======
-# PosAnak
->>>>>>> 1f788d166c3fa4a45ba414ea1aa1a8a186aa6a97
+- Manajemen data anak
+- Input data perkembangan (tinggi badan, berat badan, lingkar kepala)
+- Grafik perkembangan
+- Login kader/admin
+- Manajemen data pengguna
+- Laporan perkembangan anak
+
+## 🛠 Teknologi yang Digunakan
+
+- Vite
+- Node.js (NPM)
+- HTML, CSS, JavaScript
+
+## 📦 Cara Install & Menjalankan Aplikasi
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/Marst313/PosAnak
+   ```
+   
+2. **Masuk ke folder aplikasi**
+
+   ```bash
+   cd PosAnak
+   ```
+   
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+6. **Run the application**
+
+   ```bash
+   npm run dev
+   ```
+
+   The application will be available at `http://localhost:5173`
+
+## 📄 Lisensi
+Mengikuti lisensi repository asli (Marst313).
