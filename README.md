@@ -1,5 +1,4 @@
-# PosAnak
-
+# PosAnak - Tugas Kelompok 1 RPL
 PosAnak adalah aplikasi sistem informasi berbasis web yang digunakan untuk membantu Posyandu dalam melakukan pendataan, pemantauan, serta pelaporan tumbuh kembang anak secara digital.
 
 ## ✨ Fitur Aplikasi
